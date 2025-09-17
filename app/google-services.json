@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1062586385371",
+    "firebase_url": "https://appforshop-93457-default-rtdb.firebaseio.com",
+    "project_id": "appforshop-93457",
+    "storage_bucket": "appforshop-93457.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062586385371:android:c131dbe5f539602ba01dfe",
+        "android_client_info": {
+          "package_name": "com.example.pizzaapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1062586385371-hf4kas34e2eunuauknoh11jqb8jgrrfn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyqRjUbOp0hjHqOgl-O5RcyvCpM6GmdsI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1062586385371-hf4kas34e2eunuauknoh11jqb8jgrrfn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
